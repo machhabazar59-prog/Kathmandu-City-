@@ -1,0 +1,8 @@
+{
+  "name": "Kathmandu City: Valley Syndicate",
+  "description": "Open-world 3D Nepali action game set across Kathmandu Valley featuring auto rickshaws, classic Sajha buses, custom vehicle physics, co-op multiplayer missions, and a Gemini-powered gang decision storyline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
